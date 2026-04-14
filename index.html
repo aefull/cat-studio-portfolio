@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAT - Creative Art & Tech | 3D Game Character Specialists</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M20 5L30 10V20L20 25L10 20V10L20 5Z" fill="#F9A826" stroke="#F9A826" stroke-width="2"/>
+                    <path d="M20 25V35M10 30L20 35L30 30" stroke="#F9A826" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#team" class="nav-link">Team</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="btn-hire">Hire Us</button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <p class="hero-subtitle">— 3D GAME PRODUCTION</p>
+                <h1 class="hero-title">
+                    Craft <br>
+                    <span class="highlight">Characters</span><br>
+                    That Live.
+                </h1>
+                <p class="hero-description">
+                    CAT — Creative Art & Tech.<br>
+                    Where artistry meets engineering.
+                </p>
+                <div class="hero-services">
+                    <span>HEAD MODELING</span>
+                    <span>—</span>
+                    <span>FACIAL CAPTURE</span>
+                    <span>—</span>
+                    <span>TECHNICAL ART</span>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary">View Portfolio</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Us</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <h3>8+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="stat">
+                        <h3>60+</h3>
+                        <p>Projects Shipped</p>
+                    </div>
+                    <div class="stat">
+                        <h3>3</h3>
+                        <p>Specialists</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="character-showcase">
+                    <div class="glow-effect"></div>
+                    <!-- Placeholder for 3D character image -->
+                    <div class="character-placeholder">
+                        <p>3D Character Showcase</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">— OUR EXPERTISE</p>
+                <h2 class="section-title">Specialized Services</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <circle cx="30" cy="25" r="12" stroke="#F9A826" stroke-width="2"/>
+                            <path d="M20 35C20 35 22 32 30 32C38 32 40 35 40 35" stroke="#F9A826" stroke-width="2"/>
+                            <circle cx="26" cy="23" r="2" fill="#F9A826"/>
+                            <circle cx="34" cy="23" r="2" fill="#F9A826"/>
+                        </svg>
+                    </div>
+                    <h3>Head Modeling</h3>
+                    <p>전문화된 헤드 모델링으로 생동감 넘치는 캐릭터 얼굴을 제작합니다. 정교한 토폴로지와 디테일로 게임 캐릭터에 생명을 불어넣습니다.</p>
+                    <ul class="service-features">
+                        <li>High-poly sculpting</li>
+                        <li>Game-ready topology</li>
+                        <li>PBR texturing</li>
+                        <li>Multiple LOD levels</li>
+                    </ul>
+                </div>
+
+                <div class="service-card featured">
+                    <div class="service-badge">CORE SPECIALTY</div>
+                    <div class="service-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <rect x="15" y="15" width="30" height="25" rx="2" stroke="#F9A826" stroke-width="2"/>
+                            <circle cx="30" cy="27" r="5" stroke="#F9A826" stroke-width="2"/>
+                            <path d="M22 35L25 32L28 34L35 28L38 30" stroke="#F9A826" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Facial Capture & Animation</h3>
+                    <p>최첨단 페이셜 캡처 기술과 애니메이션 전문성으로 세밀한 표정 연기를 구현합니다. 감정 전달의 완성도를 극대화합니다.</p>
+                    <ul class="service-features">
+                        <li>Facial motion capture</li>
+                        <li>Blend shape creation</li>
+                        <li>Emotion rigging</li>
+                        <li>Real-time performance</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <path d="M25 15L30 20L25 25M35 25L30 20L35 15" stroke="#F9A826" stroke-width="2" stroke-linecap="round"/>
+                            <rect x="15" y="30" width="30" height="15" rx="2" stroke="#F9A826" stroke-width="2"/>
+                            <line x1="20" y1="35" x2="28" y2="35" stroke="#F9A826" stroke-width="2"/>
+                            <line x1="20" y1="40" x2="25" y2="40" stroke="#F9A826" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Technical Art</h3>
+                    <p>리깅, 커스텀 툴 제작, 게임 엔진 피직스 세팅까지. 아티스트와 엔지니어 사이의 완벽한 가교 역할을 수행합니다.</p>
+                    <ul class="service-features">
+                        <li>Advanced rigging systems</li>
+                        <li>Custom pipeline tools</li>
+                        <li>Physics simulation setup</li>
+                        <li>Shader development</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">— MEET THE TEAM</p>
+                <h2 class="section-title">Our Specialists</h2>
+            </div>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-image">
+                        <div class="member-placeholder">
+                            <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+                                <circle cx="40" cy="30" r="15" stroke="#F9A826" stroke-width="2"/>
+                                <path d="M20 65C20 65 25 50 40 50C55 50 60 65 60 65" stroke="#F9A826" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3>Head Modeling Specialist</h3>
+                    <p class="member-role">모델러</p>
+                    <p class="member-bio">정교한 헤드 모델링 전문가로, 캐릭터의 개성과 감정을 형상화하는 데 특화되어 있습니다.</p>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-image">
+                        <div class="member-placeholder">
+                            <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+                                <circle cx="40" cy="30" r="15" stroke="#F9A826" stroke-width="2"/>
+                                <path d="M20 65C20 65 25 50 40 50C55 50 60 65 60 65" stroke="#F9A826" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3>Facial Animation Specialist</h3>
+                    <p class="member-role">애니메이터</p>
+                    <p class="member-bio">페이셜 캡처와 애니메이션의 전문가로, 섬세한 표정 연기로 캐릭터에 생명을 불어넣습니다.</p>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-image">
+                        <div class="member-placeholder">
+                            <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+                                <circle cx="40" cy="30" r="15" stroke="#F9A826" stroke-width="2"/>
+                                <path d="M20 65C20 65 25 50 40 50C55 50 60 65 60 65" stroke="#F9A826" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3>Technical Artist</h3>
+                    <p class="member-role">TA</p>
+                    <p class="member-bio">리깅, 툴 개발, 피직스 세팅의 마스터로, 기술과 아트의 완벽한 조화를 구현합니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">— OUR WORK</p>
+                <h2 class="section-title">Portfolio</h2>
+            </div>
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="modeling">Modeling</button>
+                <button class="filter-btn" data-filter="animation">Animation</button>
+                <button class="filter-btn" data-filter="technical">Technical Art</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="modeling">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder">Project 1</div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Realistic Character Head</h3>
+                        <p>High-fidelity head modeling</p>
+                        <span class="portfolio-tag">Modeling</span>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="animation">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder">Project 2</div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Facial Performance Capture</h3>
+                        <p>Motion capture & animation</p>
+                        <span class="portfolio-tag">Animation</span>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="technical">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder">Project 3</div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Advanced Facial Rig</h3>
+                        <p>Custom rigging system</p>
+                        <span class="portfolio-tag">Technical</span>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="modeling">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder">Project 4</div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Fantasy Character Study</h3>
+                        <p>Stylized head modeling</p>
+                        <span class="portfolio-tag">Modeling</span>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="animation">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder">Project 5</div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Emotion System</h3>
+                        <p>Complex facial animation</p>
+                        <span class="portfolio-tag">Animation</span>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="technical">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder">Project 6</div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Hair Physics Setup</h3>
+                        <p>Real-time physics simulation</p>
+                        <span class="portfolio-tag">Technical</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <p class="section-subtitle">— GET IN TOUCH</p>
+                    <h2 class="section-title">Let's Create<br>Together</h2>
+                    <p>프로젝트에 대해 논의하거나 협업을 원하시나요?<br>언제든 연락 주세요.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M3 8L10.89 13.26C11.5426 13.6778 12.4574 13.6778 13.11 13.26L21 8M5 19H19C20.1046 19 21 18.1046 21 17V7C21 5.89543 20.1046 5 19 5H5C3.89543 5 3 5.89543 3 7V17C3 18.1046 3.89543 19 5 19Z" stroke="#F9A826" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:contact@cat-studio.com">contact@cat-studio.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M3 5C3 3.89543 3.89543 3 5 3H8.27924C8.70967 3 9.09181 3.27543 9.22792 3.68377L10.7257 8.17721C10.8831 8.64932 10.6694 9.16531 10.2243 9.38787L7.96701 10.5165C9.06925 12.9612 11.0388 14.9308 13.4835 16.033L14.6121 13.7757C14.8347 13.3306 15.3507 13.1169 15.8228 13.2743L20.3162 14.7721C20.7246 14.9082 21 15.2903 21 15.7208V19C21 20.1046 20.1046 21 19 21H18C9.71573 21 3 14.2843 3 6V5Z" stroke="#F9A826" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:+821012345678">+82 10-1234-5678</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M17.6569 16.6569C16.7202 17.5935 14.7616 19.5521 13.4138 20.8999C12.6327 21.681 11.3677 21.6814 10.5866 20.9003C9.26234 19.576 7.34159 17.6553 6.34315 16.6569C3.21895 13.5327 3.21895 8.46734 6.34315 5.34315C9.46734 2.21895 14.5327 2.21895 17.6569 5.34315C20.781 8.46734 20.781 13.5327 17.6569 16.6569Z" stroke="#F9A826" stroke-width="2"/>
+                                <circle cx="12" cy="11" r="3" stroke="#F9A826" stroke-width="2"/>
+                            </svg>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Seoul, South Korea</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 5L30 10V20L20 25L10 20V10L20 5Z" fill="#F9A826" stroke="#F9A826" stroke-width="2"/>
+                            <path d="M20 25V35M10 30L20 35L30 30" stroke="#F9A826" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <p>Creative Art & Tech<br>Where artistry meets engineering.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="#services">Head Modeling</a></li>
+                            <li><a href="#services">Facial Animation</a></li>
+                            <li><a href="#services">Technical Art</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#team">Team</a></li>
+                            <li><a href="#portfolio">Portfolio</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Follow Us</h4>
+                        <div class="social-links">
+                            <a href="#" aria-label="ArtStation">AS</a>
+                            <a href="#" aria-label="LinkedIn">LI</a>
+                            <a href="#" aria-label="Twitter">TW</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CAT Studio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
